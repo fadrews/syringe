@@ -1,0 +1,60 @@
+{
+    "calibration_duration": 5.0,
+    "sampling_frequency": 100,
+    "countdown_duration": 2.0,
+    "num_channels": 3,
+    "trials_per_viscosity": 5,
+    "bridge_gain": 128,
+    "output_directory": "C:\\Users\\Public",
+    "audio": {
+        "frequency": 800,
+        "enabled": true
+    },
+    "plot": {
+        "initial_scale": 0.0003,
+        "scale_padding": 1.2
+    },
+    "viscosity_labels": [
+        "A",
+        "B",
+        "C"
+    ],
+    "ghost_lines": {
+        "enabled": true,
+        "buffer_percent": 10.0,
+        "target_voltage_ratios": {
+            "A": 0.00015,
+            "B": 0.00017,
+            "C": 0.0002
+        },
+        "colors": {
+            "target_line": "#00FF00",
+            "buffer_zone": "#90EE90",
+            "buffer_alpha": 0.3
+        },
+        "line_styles": {
+            "target": "--",
+            "target_width": 2.0
+        },
+        "trajectory": {
+            "A": {
+                "ramp_up_duration": 2.0,
+                "hold_duration": 2.0,
+                "ramp_down_duration": 2.0,
+                "total_duration": 6.0
+            },
+            "B": {
+                "ramp_up_duration": 2.0,
+                "hold_duration": 3.0,
+                "ramp_down_duration": 2.0,
+                "total_duration": 7.0
+            },
+            "C": {
+                "ramp_up_duration": 2.5,
+                "hold_duration": 6.0,
+                "ramp_down_duration": 2.5,
+                "total_duration": 11.0
+            }
+        }
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "_comment_1": "========================================",
+    "_comment_2": "Phidget Viscosity Measurement System",
+    "_comment_3": "Configuration File",
+    "_comment_4": "========================================",
+    "_comment_5": "",
+    
+    "_comment_calibration": "Duration of calibration procedure in seconds",
+    "calibration_duration": 5.0,
+    
+    "_comment_sampling": "Sampling frequency in Hz (samples per second). Recommended: 100",
+    "sampling_frequency": 100,
+    
+    "_comment_countdown": "Audio countdown duration before each trial starts (seconds)",
+    "countdown_duration": 2.0,
+    
+    "_comment_channels": "Number of PhidgetBridge channels to use (0, 1, 2 = 3 channels total)",
+    "num_channels": 3,
+    
+    "_comment_trials": "Number of trials per viscosity condition",
+    "trials_per_viscosity": 5,
+    
+    "_comment_gain": "PhidgetBridge gain setting. Valid values: 1, 2, 4, 8, 16, 32, 64, 128",
+    "bridge_gain": 128,
+    
+    "_comment_output": "Directory where data files will be saved",
+    "_comment_output_examples": "Examples:",
+    "_comment_output_ex1": "  Windows: 'C:\\Users\\Public' or 'D:\\Research\\Data'",
+    "_comment_output_ex2": "  Variables: '%USERPROFILE%\\Documents\\Data' or '~/Documents/Data'",
+    "_comment_output_ex3": "  Network: '\\\\SERVER\\Share\\Data'",
+    "_comment_output_ex4": "  Current dir: '.'",
+    "output_directory": "C:\\Users\\Public",
+    
+    "_comment_audio": "Audio settings for countdown beeps",
+    "audio": {
+        "_comment": "Set 'enabled' to false to disable audio countdown",
+        "frequency": 800,
+        "enabled": true
+    },
+    
+    "_comment_plot": "Real-time plot display settings",
+    "plot": {
+        "_comment_scale": "Initial y-axis scale (voltage ratio units)",
+        "initial_scale": 0.0001,
+        "_comment_padding": "Scale padding multiplier when expanding y-axis (1.2 = 20% padding)",
+        "scale_padding": 1.2
+    },
+    
+    "_comment_labels": "Labels for each viscosity condition (must match num_channels)",
+    "viscosity_labels": [
+        "A",
+        "B",
+        "C"
+    ],
+    
+    "_comment_end": "========================================",
+    "_comment_notes": "Notes:",
+    "_comment_note1": "- Use double backslashes (\\) in Windows paths",
+    "_comment_note2": "- Comments starting with _ are ignored",
+    "_comment_note3": "- Changes take effect on next program start",
+    "_comment_note4": "- Invalid values will use defaults",
+    "_comment_note5": "========================================"
+}
